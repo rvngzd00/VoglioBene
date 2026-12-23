@@ -1,0 +1,1189 @@
+{
+  "glass-sparkling": [
+    ["DS Prosecco Millesimato Brut", "NV", "Glera", "Veneto, Italy", 7.8, 150],
+    [
+      "Dulong Cremant Brut",
+      "NV",
+      "Semillon, Cabernet Franc",
+      "Bordeaux, France",
+      9.0,
+      125
+    ]
+  ],
+  "glass-white": [
+    ["Podere29 Salina", "2025", "Chardonnay", "Puglia, Italy", 8.0, 150],
+    [
+      "Gianiani Kisi-Sauvignon Blanc",
+      "2022",
+      "Kisi, Sauvignon Blanc",
+      "Kakheti, Georgia",
+      8.2,
+      150
+    ],
+    [
+      "Barbale Rkatsiteli Late Harvest semi-sweet",
+      "2019",
+      "Rkatsiteli",
+      "Kakheti, Georgia",
+      8.5,
+      150
+    ],
+    [
+      "Girlan Gewürztraminer DOC",
+      "2022",
+      "Gewurztraminer",
+      "Alto Adige, Italy",
+      8.6,
+      150
+    ],
+    [
+      "Antica Cascina Roero Arneis SRU Riserva DOCG",
+      "2020",
+      "Arneis",
+      "Piedmont, Italy",
+      8.6,
+      150
+    ],
+    [
+      "Bellaria Fiano di Avellino DOCG",
+      "2022",
+      "Fiano",
+      "Campania, Italy",
+      8.8,
+      150
+    ]
+  ],
+  "glass-rose": [
+    ["De Stefani Rose Rosato", "2024", "Raboso", "Veneto, Italy", 7.1, 150]
+  ],
+  "glass-amber": [
+    [
+      "De Stefani Naturalmente Orange",
+      "2022",
+      "Pinot Grigio",
+      "Veneto, Italy",
+      7.8,
+      150
+    ]
+  ],
+  "glass-red": [
+    [
+      "De Stefani Venezia DOC Exclusively bottled",
+      "2023",
+      "Merlot, Cabernet Sauvignon",
+      "Veneto, Italy",
+      7.6,
+      150
+    ],
+    [
+      "De Stefani Naturalmente Rosso",
+      "2020",
+      "Merlot, Raboso",
+      "Veneto, Italy",
+      7.7,
+      150
+    ],
+    [
+      "Dakishvili Family Selection Saperavi Qvevri",
+      "2021",
+      "Saperavi",
+      "Kakheti, Georgia",
+      7.7,
+      150
+    ],
+    ["Podere29 Duna IGT", "2024", "Susumaniello", "Puglia, Italy", 7.9, 150],
+    [
+      "Corte San Benedetto Il Mio Corte IGT",
+      "2014",
+      "Corvina, Corvinone, Rondinella",
+      "Veneto, Italy",
+      10.0,
+      150
+    ]
+  ],
+  "glass-dessert": [
+    [
+      "Mazzioti “Terra di Melona” IGP",
+      "2019",
+      "Grechetto, Malvasia",
+      "Lazio, Italy",
+      7.0,
+      80
+    ],
+    ["Dakishvili Family Kisi", "2020", "Kisi", "Kakheti, Georgia", 7.5, 80],
+    [
+      "Dakishvili Family Saperavi",
+      "2020",
+      "Saperavi",
+      "Kakheti, Georgia",
+      7.5,
+      80
+    ],
+    [
+      "Corte San Benedetto Recioto della Valpolicella DOCG",
+      "2018",
+      "Corvina, Corvinone, Rondinella",
+      "Veneto, Italy",
+      8.5,
+      80
+    ]
+  ],
+  "bottle-sparkling": [
+    [
+      "DS Prosecco Millesimato Brut",
+      "NV",
+      "Glera",
+      "Veneto, Italy",
+      36.0,
+      null
+    ],
+    [
+      "De Stefani Prosecco Rosé 0.15 DOC",
+      "2025",
+      "Glera, Pinot Noir",
+      "Veneto, Italy",
+      39.0,
+      null
+    ],
+    [
+      "De Stefani Prosecco 0.15 Extra Dry DOC",
+      "2025",
+      "Glera",
+      "Veneto, Italy",
+      42.5,
+      null
+    ],
+    [
+      "De Stefani Blanc de Noirs Metodo Classico",
+      "NV",
+      "Raboso",
+      "Veneto, Italy",
+      44.0,
+      null
+    ],
+    [
+      "De Stefani Rosé Metodo Classico",
+      "2010",
+      "Raboso",
+      "Veneto, Italy",
+      50.0,
+      null
+    ],
+    [
+      "Tiare Remuav Rouge Metodo Classico 32M",
+      "NV",
+      "Petit Rouge",
+      "Friuli-Venezia Giulia, Italy",
+      55.5,
+      null
+    ],
+    [
+      "Marchese Antinori Cuveé Royal DOCG",
+      "NV",
+      "Chardonnay, Pinot Blanc, Pinot Noir",
+      "Tuscany, Italy",
+      78.0,
+      null
+    ],
+    [
+      "Marchese Antinori Blanc de Blanc DOCG",
+      "NV",
+      "Pinot Blanc",
+      "Tuscany, Italy",
+      88.5,
+      null
+    ],
+    [
+      "Dulong Cremant Brut",
+      "NV",
+      "Semillon, Cabernet Franc",
+      "Bordeaux, France",
+      45.0,
+      null
+    ],
+    [
+      "Nicolas Feuillatte Exclusive Reserve Brut",
+      "NV",
+      "Pinot Noir, Meunier, Chardonnay",
+      "Champagne",
+      86.0,
+      null
+    ],
+    [
+      "Nicolas Feuillatte Exclusive Reserve Rosé Brut",
+      "NV",
+      "Pinot Noir, Meunier, Chardonnay",
+      "Champagne",
+      94.0,
+      null
+    ],
+    [
+      "Henriot Souverain Brut",
+      "NV",
+      "Pinot Noir, Chardonnay, Meunier",
+      "Champagne",
+      100.0,
+      null
+    ],
+    [
+      "Gosset Grande Reserve Brut",
+      "NV",
+      "Pinot Noir, Chardonnay, Meunier",
+      "Champagne",
+      120.0,
+      null
+    ],
+    [
+      "Dakishvili Family Chardonnay Blanc de Blancs Brut Zero Metodo Classico",
+      "2022",
+      "Chardonnay",
+      "Kakheti, Georgia",
+      47.0,
+      null
+    ],
+    [
+      "Dakishvili Family Pinot Noir Brut Zero Metodo Classico",
+      "2022",
+      "Pinot Noir",
+      "Kakheti, Georgia",
+      47.0,
+      null
+    ]
+  ],
+  "bottle-white": [
+    [
+      "Antica Cascina Roero Arneis Vezza d’Alba DOCG",
+      "2022",
+      "Arneis",
+      "Piedmont, Italy",
+      38.5,
+      null
+    ],
+    [
+      "Antica Cascina Langhe Favorita",
+      "2022",
+      "Favorita",
+      "Piedmont, Italy",
+      39.0,
+      null
+    ],
+    [
+      "Antica Cascina Roero Arneis SRU Riserva DOCG",
+      "2020",
+      "Arneis",
+      "Piedmont, Italy",
+      43.0,
+      null
+    ],
+    [
+      "Salvano Roero Arneis DOCG",
+      "2021",
+      "Arneis",
+      "Piedmont, Italy",
+      44.0,
+      null
+    ],
+    [
+      "Fontanassa Citu 1921 DOCG Gavi di Gavi",
+      "2016",
+      "Cortese",
+      "Piedmont, Italy",
+      48.0,
+      null
+    ],
+    [
+      "Girlan Gewürztraminer DOC",
+      "2022",
+      "Gewurztraminer",
+      "Alto Adige, Italy",
+      43.0,
+      null
+    ],
+    [
+      "Girlan Pinot Bianco Riserva “Flora” DOC",
+      "2018",
+      "Pinot Blanc",
+      "Alto Adige, Italy",
+      50.0,
+      null
+    ],
+    [
+      "Girlan Sauvignon Blanc “Flora” DOC",
+      "2020",
+      "Sauvignon Blanc",
+      "Alto Adige, Italy",
+      50.0,
+      null
+    ],
+    [
+      "Girlan Chardonnay “Flora” DOC",
+      "2019",
+      "Chardonnay",
+      "Alto Adige, Italy",
+      50.0,
+      null
+    ],
+    [
+      "Girlan Gewürztraminer “Flora” DOC",
+      "2019",
+      "Gewurztraminer",
+      "Alto Adige, Italy",
+      50.0,
+      null
+    ],
+    [
+      "Inama Vigneti di Foscarino Soave Classico DOC",
+      "2017",
+      "Garganega",
+      "Veneto, Italy",
+      39.0,
+      null
+    ],
+    [
+      "De Stefani Pinot Grigio DOC",
+      "2024",
+      "Pinot Grigio",
+      "Veneto, Italy",
+      41.0,
+      null
+    ],
+    [
+      "Inama Vin Soave Classico DOC",
+      "2024",
+      "Garganega",
+      "Veneto, Italy",
+      42.5,
+      null
+    ],
+    [
+      "Inama Carbonare Soave Classico DOC",
+      "2022",
+      "Garganega",
+      "Veneto, Italy",
+      44.0,
+      null
+    ],
+    [
+      "Sparici Landini Lugana DOC",
+      "2024",
+      "Turbiana",
+      "Veneto, Italy",
+      45.0,
+      null
+    ],
+    [
+      "Inama Vigneti du Lot Soave Classico DOC",
+      "2016",
+      "Garganega",
+      "Veneto, Italy",
+      46.0,
+      null
+    ],
+    [
+      "Inama 30° Anniversario Foscarino Soave Classico DOC",
+      "2022",
+      "Garganega",
+      "Veneto, Italy",
+      47.0,
+      null
+    ],
+    [
+      "De Stefani Venis",
+      "2024",
+      "Sauvignon Blanc",
+      "Veneto, Italy",
+      48.5,
+      null
+    ],
+    [
+      "De Stefani Olmera IGT",
+      "2019",
+      "Tocai, Sauvignon Blanc",
+      "Veneto, Italy",
+      50.0,
+      null
+    ],
+    [
+      "Inama Vulcaia Fume Sauvignon IGT",
+      "2019",
+      "Sauvignon Blanc",
+      "Veneto, Italy",
+      68.0,
+      null
+    ],
+    [
+      "Inama Vulcaia Fumé Sauvignon IGT 1.5l",
+      "2017",
+      "Sauvignon Blanc",
+      "Veneto, Italy",
+      125.0,
+      null
+    ],
+    [
+      "Tiare Sauvignon Blanc",
+      "2023",
+      "Sauvignon Blanc",
+      "Friuli-Venezia Giulia, Italy",
+      41.0,
+      null
+    ],
+    [
+      "Antinori Cervaro Castello della Sala IGT",
+      "2022",
+      "Chardonnay, Grechetto",
+      "Umbria, Italy",
+      120.0,
+      null
+    ],
+    [
+      "Bellaria Fiano di Avellino DOCG",
+      "2022",
+      "Fiano",
+      "Campania, Italy",
+      44.0,
+      null
+    ],
+    [
+      "Nativ Suadens IGT",
+      "2020",
+      "Falanghina, Fiano, Greco",
+      "Campania, Italy",
+      46.0,
+      null
+    ],
+    ["Podere29 Salina", "2025", "Chardonnay", "Puglia, Italy", 40.0, null],
+    [
+      "La Pruina Non T’aspetti",
+      "2024",
+      "Negroamaro",
+      "Puglia, Italy",
+      42.0,
+      null
+    ],
+    [
+      "Podere29 Salina Limited Edition / Oak barrel",
+      "2024",
+      "Chardonnay",
+      "Puglia, Italy",
+      43.0,
+      null
+    ],
+    [
+      "Chateau Mere Pinot Blanc-Krakhuna",
+      "2024",
+      "Pinot Blanc, Krakhuna",
+      "Kakheti, Georgia",
+      39.0,
+      null
+    ],
+    [
+      "Gianiani Kisi-Sauvignon Blanc",
+      "2022",
+      "Sauvignon Blanc, Kisi",
+      "Kakheti, Georgia",
+      41.0,
+      null
+    ],
+    [
+      "Barbale Rkatsiteli Late Harvest semi-sweet",
+      "2019",
+      "Rkatsiteli",
+      "Kakheti, Georgia",
+      42.5,
+      null
+    ],
+    [
+      "Peradze Kisi Oak semi-dry",
+      "2022",
+      "Kisi",
+      "Kakheti, Georgia",
+      48.0,
+      null
+    ],
+    ["Orkoli Tsolikouri", "2022", "Tsolikouri", "Imereti, Georgia", 48.5, null],
+    [
+      "Terra Dacia Pinot Grigio",
+      "2023",
+      "Pinot Grigio",
+      "Valul lui Traian, Moldova",
+      43.0,
+      null
+    ],
+    [
+      "Terra Dacia Sauvignon Blanc",
+      "2023",
+      "Sauvignon Blanc",
+      "Valul lui Traian, Moldova",
+      44.0,
+      null
+    ]
+  ],
+  "bottle-red": [
+    [
+      "Salvano TR3",
+      "NV",
+      "Nebbiolo, Barbera, Cabernet Sauvignon",
+      "Piedmont, Italy",
+      42.0,
+      null
+    ],
+    [
+      "Salvano Barbera d’Alba Maestrale DOC",
+      "2019",
+      "Barbera",
+      "Piedmont, Italy",
+      44.0,
+      null
+    ],
+    [
+      "Salvano Diano d’Alba Fosco DOCG",
+      "2017",
+      "Dolcetto",
+      "Piedmont, Italy",
+      46.0,
+      null
+    ],
+    [
+      "Antica Cascina Roero Vigna Sant’ Anna Riserva",
+      "2019",
+      "Nebbiolo",
+      "Piedmont, Italy",
+      46.5,
+      null
+    ],
+    [
+      "Salvano Langhe Trabuch DOC",
+      "2019",
+      "Barbera, Nebbiolo, Cabernet Sauvignon",
+      "Piedmont, Italy",
+      50.0,
+      null
+    ],
+    [
+      "Camparo Barolo Boiolo DOCG",
+      "2012",
+      "Nebbiolo",
+      "Piedmont, Italy",
+      85.5,
+      null
+    ],
+    [
+      "Salvano Barolo Riserva DOCG",
+      "2014",
+      "Nebbiolo",
+      "Piedmont, Italy",
+      90.0,
+      null
+    ],
+    [
+      "Camparo Barolo Boiolo DOCG",
+      "2011",
+      "Nebbiolo",
+      "Piedmont, Italy",
+      91.0,
+      null
+    ],
+    [
+      "Scarzello Barolo Sarmassa Vigna Merenda DOCG",
+      "2008",
+      "Nebbiolo",
+      "Piedmont, Italy",
+      94.0,
+      null
+    ],
+    [
+      "Girlan Pinot Noir Riserva “Trattmann”",
+      "2018",
+      "Pinot Noir",
+      "Alto Adige, Italy",
+      63.0,
+      null
+    ],
+    [
+      "Tiare Pinuar IGP",
+      "2022",
+      "Pinot Noir",
+      "Friuli-Venezia Giulia, Italy",
+      44.0,
+      null
+    ],
+    [
+      "Binomio Montepulciano d’Abruzzo Riserva DOC",
+      "2021",
+      "Montepulciano",
+      "Abruzzo, Italy",
+      79.0,
+      null
+    ],
+    [
+      "Bellaria Taurasi DOCG",
+      "2009",
+      "Aglianico",
+      "Campania, Italy",
+      74.0,
+      null
+    ],
+    [
+      "Bellaria Taurasi DOCG",
+      "2014",
+      "Aglianico",
+      "Campania, Italy",
+      84.0,
+      null
+    ],
+    [
+      "Bellaria Irpinia Campi Taurasini “Core” DOP",
+      "2012",
+      "Aglianico",
+      "Campania, Italy",
+      86.0,
+      null
+    ],
+    [
+      "Bellaria Taurasi DOCG",
+      "2012",
+      "Aglianico",
+      "Campania, Italy",
+      89.0,
+      null
+    ],
+    [
+      "Agriolas Turriga",
+      "2020",
+      "Cannonau, Malvasia Nera, Carignano, Bovale",
+      "Sardinia, Italy",
+      132.5,
+      null
+    ],
+    [
+      "De Stefani Venezia DOC Exclusively bottled",
+      "2023",
+      "Merlot, Cabernet Sauvignon",
+      "Veneto, Italy",
+      38.0,
+      null
+    ],
+    [
+      "De Stefani Naturalmente Rosso",
+      "2020",
+      "Merlot, Raboso",
+      "Veneto, Italy",
+      38.5,
+      null
+    ],
+    [
+      "De Stefani Pinot Noir IGT",
+      "2021",
+      "Pinot Noir",
+      "Veneto, Italy",
+      38.5,
+      null
+    ],
+    [
+      "Inama Carmenere Piu IGT",
+      "2022",
+      "Carmenere, Merlot",
+      "Veneto, Italy",
+      40.0,
+      null
+    ],
+    ["Inama Campo del Lago IGT", "2021", "Merlot", "Veneto, Italy", 43.0, null],
+    [
+      "De Stefani Riserva DOC",
+      "2021",
+      "Cabernet Sauvignon",
+      "Veneto, Italy",
+      44.0,
+      null
+    ],
+    ["Inama Carminium DOC", "2015", "Carmenere", "Veneto, Italy", 46.0, null],
+    [
+      "De Stefani Soler IGT",
+      "2022",
+      "Merlot, Cabernet Sauvignon, Carmenere, Refosco, Marzemino",
+      "Veneto, Italy",
+      46.5,
+      null
+    ],
+    [
+      "Corte San Benedetto Il Mio Corte IGT",
+      "2014",
+      "Corvina, Corvinone, Rondinella",
+      "Veneto, Italy",
+      50.0,
+      null
+    ],
+    [
+      "Inama Bradisismo IGT",
+      "2015",
+      "Merlot, Carmenere",
+      "Veneto, Italy",
+      59.0,
+      null
+    ],
+    ["De Stefani Kreda IGT", "2015", "Refosco", "Veneto, Italy", 62.5, null],
+    [
+      "Zyme Valpolicella Classico Superiore DOP",
+      "2019",
+      "Corvina, Corvinone, Rondinella, Osoleta",
+      "Veneto, Italy",
+      69.0,
+      null
+    ],
+    [
+      "Sparici Landini Amarone della Valpolicella DOCG",
+      "2019",
+      "Corvina, Corvinone, Rondinella",
+      "Veneto, Italy",
+      72.0,
+      null
+    ],
+    [
+      "De Stefani Malanotte DOCG",
+      "2013",
+      "Raboso",
+      "Veneto, Italy",
+      72.5,
+      null
+    ],
+    [
+      "Inama Oratorio di San Lorenzo DOC",
+      "2020",
+      "Carmenere",
+      "Veneto, Italy",
+      81.5,
+      null
+    ],
+    [
+      "Garbole Heletto",
+      "2015",
+      "Corvina, Corvinone, Rondinella",
+      "Veneto, Italy",
+      90.0,
+      null
+    ],
+    [
+      "Zyme Kairos IGP",
+      "2017",
+      "11 red grapes and 4 white grapes",
+      "Veneto, Italy",
+      92.5,
+      null
+    ],
+    ["Zyme Syrah IGP", "2015", "Syrah", "Veneto, Italy", 97.0, null],
+    [
+      "De Stefani Stéfen 1624 Refrontolo DOCG",
+      "2021",
+      "Marzemino",
+      "Veneto, Italy",
+      105.0,
+      null
+    ],
+    [
+      "Garbole Hatteso Amarone della Valpolicella DOC",
+      "2012",
+      "Corvina, Corvinone, Rondinella",
+      "Veneto, Italy",
+      160.0,
+      null
+    ],
+    [
+      "Zyme Harlequin IGP",
+      "2015",
+      "12 red grapes and 4 white grapes",
+      "Veneto, Italy",
+      490.0,
+      null
+    ],
+    [
+      "Tenuta dell’Ornellaia Le Volte",
+      "",
+      "Merlot, Cabernet Sauvignon, Sangiovese",
+      "Tuscany, Italy",
+      46.6,
+      null
+    ],
+    [
+      "Ridolfi Fiero IGT",
+      "2018",
+      "Merlot, Sangiovese",
+      "Tuscany, Italy",
+      48.0,
+      null
+    ],
+    [
+      "Casa Emma Chianti Classico Riserva Vignalparoco DOCG BIO",
+      "2020",
+      "Sangiovese",
+      "Tuscany, Italy",
+      48.5,
+      null
+    ],
+    [
+      "Casa Emma Chianti Classico Gran Selizione DOCG BIO",
+      "2019",
+      "Sangiovese",
+      "Tuscany, Italy",
+      63.0,
+      null
+    ],
+    [
+      "Casa Emma HARENAE Super Tuscan IGT BIO",
+      "2021",
+      "Sangiovese",
+      "Tuscany, Italy",
+      69.0,
+      null
+    ],
+    ["Casa Emma Soloio BIO", "2021", "Merlot", "Tuscany, Italy", 80.0, null],
+    [
+      "Ridolfi Donna Rebecca Brunello di Montalcino DOCG",
+      "2017",
+      "Sangiovese",
+      "Tuscany, Italy",
+      85.0,
+      null
+    ],
+    [
+      "Tenuta il Poggione Brunello di Montalcino",
+      "2019",
+      "Sangiovese",
+      "Tuscany, Italy",
+      88.5,
+      null
+    ],
+    [
+      "Tenuta di San Guido Guidalberto",
+      "2019",
+      "Merlot, Cabernet Sauvignon",
+      "Tuscany, Italy",
+      104.0,
+      null
+    ],
+    [
+      "Antinori Pian delle Vigne Brunello di Montalcino DOCG",
+      "2020",
+      "Sangiovese",
+      "Tuscany, Italy",
+      105.0,
+      null
+    ],
+    [
+      "Antinori Badia Passignano Riserva Chianti Classico DOCG",
+      "2021",
+      "Sangiovese",
+      "Tuscany, Italy",
+      105.0,
+      null
+    ],
+    [
+      "Tenuta Luce",
+      "2022",
+      "Sangiovese, Merlot",
+      "Tuscany, Italy",
+      166.0,
+      null
+    ],
+    [
+      "Antinori Tignanello IGT",
+      "2022",
+      "Sangiovese, Cabernet Sauvignon, Cabernet Franc",
+      "Tuscany, Italy",
+      220.0,
+      null
+    ],
+    [
+      "Antinori Tignanello IGT 1.5l",
+      "2016",
+      "Sangiovese, Cabernet Sauvignon, Cabernet Franc",
+      "Tuscany, Italy",
+      585.0,
+      null
+    ],
+    [
+      "Antinori Solaia IGT",
+      "2021",
+      "Sangiovese, Cabernet Sauvignon, Cabernet Franc",
+      "Tuscany, Italy",
+      600.0,
+      null
+    ],
+    ["Podere29 Duna IGT", "2024", "Susumaniello", "Puglia, Italy", 39.5, null],
+    [
+      "Podere29 Gelso Nero IGT BIO",
+      "2023",
+      "Nero di Troia",
+      "Puglia, Italy",
+      40.0,
+      null
+    ],
+    [
+      "Podere29 Avia Pervia IGT",
+      "2024",
+      "Primitivo",
+      "Puglia, Italy",
+      40.0,
+      null
+    ],
+    [
+      "La Pruina Salice Salentino DOP",
+      "2022",
+      "Negroamaro, Malvasia Nera",
+      "Puglia, Italy",
+      42.0,
+      null
+    ],
+    [
+      "Podere29 Gelso d’Oro IGT",
+      "2022",
+      "Nero di Troia",
+      "Puglia, Italy",
+      50.0,
+      null
+    ],
+    [
+      "La Pruina Pezza Franca IGP",
+      "2022",
+      "Negroamaro",
+      "Puglia, Italy",
+      52.0,
+      null
+    ],
+    [
+      "Podere29 Duna IGT Oak barrel",
+      "2021",
+      "Susumaniello",
+      "Puglia, Italy",
+      53.0,
+      null
+    ],
+    [
+      "Dakishvili Family Selection Saperavi Qvevri",
+      "2021",
+      "Saperavi",
+      "Kakheti, Georgia",
+      38.5,
+      null
+    ],
+    [
+      "Chateau Mere Pinot Noir-Otskhanuri",
+      "2024",
+      "Pinot Noir, Otskhanuri Sapere",
+      "Kakheti, Georgia",
+      39.0,
+      null
+    ],
+    [
+      "Chateau Mere Malbec-Saperavi",
+      "2024",
+      "Malbec, Saperavi",
+      "Kakheti, Georgia",
+      40.0,
+      null
+    ],
+    [
+      "Solomnishvili #22 Saperavi Qvevri",
+      "2018",
+      "Saperavi",
+      "Kakheti, Georgia",
+      46.0,
+      null
+    ],
+    [
+      "Chona’s Marani Saperavi",
+      "2023",
+      "Saperavi",
+      "Kakheti, Georgia",
+      46.0,
+      null
+    ],
+    [
+      "Disveli Estate Pinot Noir Qvevri",
+      "2023",
+      "Pinot Noir",
+      "Kartli, Georgia",
+      48.5,
+      null
+    ],
+    [
+      "Disveli Estate Budeshuri Qvevri",
+      "2022",
+      "Budeshuri Saperavi",
+      "Kartli, Georgia",
+      49.5,
+      null
+    ],
+    [
+      "Solomnishvili “WeMe” Qvevri",
+      "2018",
+      "Saperavi",
+      "Kakheti, Georgia",
+      50.0,
+      null
+    ],
+    [
+      "Disveli Estate Danakharuli Reserve",
+      "2022",
+      "Danakharauli",
+      "Kartli, Georgia",
+      55.0,
+      null
+    ],
+    [
+      "Solomnishvili Revolution Qvevri",
+      "2017",
+      "Saperavi",
+      "Kakheti, Georgia",
+      58.0,
+      null
+    ],
+    [
+      "Solomnishvili “1984” Qvevri",
+      "2018",
+      "Saperavi",
+      "Kakheti, Georgia",
+      58.0,
+      null
+    ],
+    [
+      "Terra Dacia Pinot Noir",
+      "2021",
+      "Pinot Noir",
+      "Valul lui Traian, Moldova",
+      43.0,
+      null
+    ],
+    [
+      "Terra Dacia Cabernet Franc",
+      "2021",
+      "Cabernet Franc",
+      "Valul lui Traian, Moldova",
+      44.5,
+      null
+    ],
+    [
+      "Terra Dacia Red Blend",
+      "2019",
+      "Cabernet Sauvignon, Merlot, Saperavi",
+      "Valul lui Traian, Moldova",
+      47.0,
+      null
+    ]
+  ],
+  "bottle-rose": [
+    ["De Stefani Rose Rosato", "2024", "Raboso", "Veneto, Italy", 35.5, null],
+    [
+      "Fontanassa ‘Rosa’ Rosato",
+      "NV",
+      "Dolcetto",
+      "Piedmont, Italy",
+      40.0,
+      null
+    ],
+    [
+      "La Pruina Radilia Rosato IGP",
+      "2024",
+      "Susumaniello",
+      "Puglia, Italy",
+      42.0,
+      null
+    ]
+  ],
+  "bottle-amber": [
+    [
+      "De Stefani Naturalmente Orange",
+      "2022",
+      "Pinot Grigio",
+      "Veneto, Italy",
+      39.0,
+      null
+    ],
+    [
+      "Tavankari Mtsvane Qvevri",
+      "2022",
+      "Mtsvane",
+      "Kakheti, Georgia",
+      43.5,
+      null
+    ],
+    [
+      "Dakishvili Family Kisi Qvevri",
+      "2023",
+      "Kisi",
+      "Kakheti, Georgia",
+      44.0,
+      null
+    ],
+    [
+      "Barbale Chinebuli Exceptional Harvest",
+      "2022",
+      "Chinebuli",
+      "Kartli, Georgia",
+      47.5,
+      null
+    ]
+  ],
+  "bottle-dessert": [
+    [
+      "Mazzioti “Terra di Melona” IGP",
+      "2019",
+      "Grechetto, Malvasia",
+      "Lazio, Italy",
+      40.0,
+      null
+    ],
+    ["Dakishvili Family Kisi", "2020", "Kisi", "Kakheti, Georgia", 44.5, null],
+    [
+      "Dakishvili Family Saperavi",
+      "2020",
+      "Saperavi",
+      "Kakheti, Georgia",
+      44.5,
+      null
+    ],
+    ["Fontanassa Testematte", "2018", "Cortese", "Piedmont, Italy", 50.0, null],
+    [
+      "Corte San Benedetto Recioto della Valpolicella DOCG",
+      "2018",
+      "Corvina, Corvinone, Rondinella",
+      "Veneto, Italy",
+      57.5,
+      null
+    ],
+    [
+      "Bellaria Irpinia “Senso” Passito di Fiano DOC",
+      "2018",
+      "Fiano",
+      "Campania, Italy",
+      63.5,
+      null
+    ],
+    [
+      "Zyme Recioto della Valpolicella Classico DOCG",
+      "2015",
+      "Corvina, Corvinone, Rondinella, Molinara, Croatina",
+      "Veneto, Italy",
+      260.0,
+      null
+    ]
+  ],
+  "bottle-zero": [
+    [
+      "Casa Emma Zeero White",
+      "NV",
+      "Chardonnay, Sauvignon Blanc, Vernaccia",
+      "Tuscany, Italy",
+      35.0,
+      null
+    ],
+    [
+      "Casa Emma Zeero Sangiovese Red",
+      "NV",
+      "Sangiovese",
+      "Tuscany, Italy",
+      35.0,
+      null
+    ],
+    ["DS Zero White Sparkling", "NV", "Glera", "Veneto, Italy", 48.0, null]
+  ]
+}

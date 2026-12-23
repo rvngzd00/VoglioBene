@@ -1,0 +1,6 @@
+docs
+qa
+dist
+node_modules
+.env*
+*.zip
