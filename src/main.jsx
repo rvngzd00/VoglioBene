@@ -349,11 +349,10 @@ function Visit({ lang }) {
           </div>
         </div>
         <div className="credits">
-          <span>{t.demo}</span>
           <a href="#home" aria-label={t.back}>
             <ArrowUp size={19} />
           </a>
-          <strong>CRAFTED BY RVNGZD ©</strong>
+          <strong>CRAFTED BY RVNGZD®</strong>
         </div>
       </div>
     </footer>

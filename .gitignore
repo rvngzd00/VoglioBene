@@ -1,6 +1,11 @@
 node_modules/
 dist/
-.vercel/
 .DS_Store
+.env
+.env.*
+!.env.example
+*.log
+*.zip
+.vercel/
+coverage/
 .env*
-qa/results/

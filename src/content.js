@@ -52,7 +52,6 @@ export const copy = {
     days: ["Pirmdiena – ceturtdiena", "Piektdiena – sestdiena", "Svētdiena"],
     map: "Atvērt karti",
     back: "Uz augšu",
-    demo: "Dizaina koncepts · Attēli veidoti ar MI",
   },
   en: {
     nav: ["Home", "Menu", "Our story", "Contact"],
@@ -93,7 +92,6 @@ export const copy = {
     days: ["Monday – Thursday", "Friday – Saturday", "Sunday"],
     map: "Open map",
     back: "Back to top",
-    demo: "Design concept · AI-generated imagery",
   },
 
   ru: {
@@ -135,6 +133,5 @@ export const copy = {
     days: ["Пн – Чт", "Пт – Сб", "Воскресенье"],
     map: "Открыть карту",
     back: "Наверх",
-    demo: "Дизайн-концепт · Изображения созданы с ИИ",
   },
 };
