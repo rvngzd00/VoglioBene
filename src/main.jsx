@@ -352,7 +352,7 @@ function Visit({ lang }) {
           <a href="#home" aria-label={t.back}>
             <ArrowUp size={19} />
           </a>
-          <strong>CRAFTED BY RVNGZD®</strong>
+          <strong><a className="creator-link" href="https://rvngzd.com/" target="_blank" rel="noopener noreferrer">CRAFTED BY RVNGZD ©</a></strong>
         </div>
       </div>
     </footer>
